@@ -6,6 +6,7 @@ I build browser-based simulations, mostly about self-driving cars, computer visi
 
 | Project | Description | Demo |
 |---|---|---|
+| [parking-lot-sim](https://github.com/davidleedom-ai/parking-lot-sim) | Self-driving cars find the closest open spot to the store without hitting each other. | [Open](https://davidleedom-ai.github.io/parking-lot-sim/) |
 | [neural-car-trainer](https://github.com/davidleedom-ai/neural-car-trainer) | Cars learn to drive a track using neural networks and a genetic algorithm. | [Open](https://davidleedom-ai.github.io/neural-car-trainer/) |
 | [traffic-signal-sim](https://github.com/davidleedom-ai/traffic-signal-sim) | Compares a fixed-timer traffic light with a sensor-based one on identical traffic. | [Open](https://davidleedom-ai.github.io/traffic-signal-sim/) |
 | [vision-lane-assist](https://github.com/davidleedom-ai/vision-lane-assist) | Camera-based lane detection, sign recognition, emergency braking and PID steering. | [Open](https://davidleedom-ai.github.io/vision-lane-assist/) |
