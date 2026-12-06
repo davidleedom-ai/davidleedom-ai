@@ -1,19 +1,15 @@
-# Hi, I'm David 👋
+## David Leedom
 
-I build interactive, browser-based simulations — mostly around **autonomous driving**, **computer vision**, and **control systems** — using vanilla JavaScript and HTML5 Canvas, with no frameworks and no build step.
+I build browser-based simulations, mostly about self-driving cars, computer vision and control systems. Everything is plain JavaScript and HTML canvas, and each project runs in the browser with no install.
 
-## 🚗 Featured Projects
+### Projects
 
-| Project | What it does | Demo |
+| Project | Description | Demo |
 |---|---|---|
-| [**vision-lane-assist**](https://github.com/davidleedom-ai/vision-lane-assist) | Camera-based perception lab: RGB-pixel lane detection, Bird's-Eye-View projection, traffic sign recognition, emergency braking, and a live-tunable PID steering controller. | [▶ Try it](https://davidleedom-ai.github.io/vision-lane-assist/) |
-| [**autopilot-sim**](https://github.com/davidleedom-ai/autopilot-sim) | 2D self-driving car with 5-beam LIDAR raycasting, a draw-your-own track builder, and a live telemetry HUD. | [▶ Try it](https://davidleedom-ai.github.io/autopilot-sim/) |
-| [**multi-cipher-lab**](https://github.com/davidleedom-ai/multi-cipher-lab) | QWERTY-shift and Caesar cipher encoder/decoder with brute-force auto-crack and shareable secret links. | [▶ Try it](https://davidleedom-ai.github.io/multi-cipher-lab/) |
+| [neural-car-trainer](https://github.com/davidleedom-ai/neural-car-trainer) | Cars learn to drive a track using neural networks and a genetic algorithm. | [Open](https://davidleedom-ai.github.io/neural-car-trainer/) |
+| [traffic-signal-sim](https://github.com/davidleedom-ai/traffic-signal-sim) | Compares a fixed-timer traffic light with a sensor-based one on identical traffic. | [Open](https://davidleedom-ai.github.io/traffic-signal-sim/) |
+| [vision-lane-assist](https://github.com/davidleedom-ai/vision-lane-assist) | Camera-based lane detection, sign recognition, emergency braking and PID steering. | [Open](https://davidleedom-ai.github.io/vision-lane-assist/) |
+| [autopilot-sim](https://github.com/davidleedom-ai/autopilot-sim) | 2D self-driving car with LIDAR-style sensors and a track editor. | [Open](https://davidleedom-ai.github.io/autopilot-sim/) |
+| [multi-cipher-lab](https://github.com/davidleedom-ai/multi-cipher-lab) | QWERTY-shift and Caesar cipher encoder and decoder. | [Open](https://davidleedom-ai.github.io/multi-cipher-lab/) |
 
-## 🛠️ Tools
-
-JavaScript · TypeScript · HTML5 Canvas · Web Audio API · Git
-
----
-
-<sub>🔐 Ud tiy xab ewas rgua tiy aew a bwes — *stuck? try the [Cipher Lab](https://davidleedom-ai.github.io/multi-cipher-lab/).*</sub>
+<sub>Ud tiy xab ewas rgua tiy aew a bwes</sub>
